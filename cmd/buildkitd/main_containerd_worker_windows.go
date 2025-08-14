@@ -1,4 +1,4 @@
-package buildkitd_main
+package main
 
 import (
 	runhcsoptions "github.com/Microsoft/hcsshim/cmd/containerd-shim-runhcs-v1/options"

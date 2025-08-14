@@ -1,4 +1,4 @@
-package buildctl_main
+package main
 
 import (
 	"fmt"

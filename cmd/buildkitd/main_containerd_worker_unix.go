@@ -1,6 +1,6 @@
 //go:build !windows
 
-package buildkitd_main
+package main
 
 import (
 	runcoptions "github.com/containerd/containerd/api/types/runc/options"

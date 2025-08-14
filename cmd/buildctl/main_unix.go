@@ -1,6 +1,6 @@
 //go:build !windows
 
-package buildctl_main
+package main
 
 import (
 	"syscall"

@@ -1,6 +1,6 @@
 //go:build !linux
 
-package buildkitd_main
+package main
 
 import (
 	"os"

@@ -1,6 +1,6 @@
 //go:build !windows
 
-package buildkitd_main
+package main
 
 import (
 	"crypto/tls"

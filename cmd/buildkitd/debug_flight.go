@@ -1,4 +1,4 @@
-package buildkitd_main
+package main
 
 import (
 	"fmt"
