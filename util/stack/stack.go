@@ -141,7 +141,7 @@ func convertStack(s errors.StackTrace) *Stack {
 	helpersMu.RLock()
 	defer helpersMu.RUnlock()
 	for _, f := range s {
-		dt, err := errors.MarshalTextOfUintptrFrame(f)
+		dt, err := f.MarshalText()
 		if err != nil {
 			continue
 		}
