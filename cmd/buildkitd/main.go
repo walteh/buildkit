@@ -114,7 +114,7 @@ func registerWorkerInitializer(wi workerInitializer, flags ...cli.Flag) {
 	appFlags = append(appFlags, flags...)
 }
 
-func App(serverOptions ...grpc.ServerOption) *cli.App {
+func App() *cli.App {
 	cli.VersionPrinter = func(c *cli.Context) {
 		fmt.Println(c.App.Name, version.Package, c.App.Version, version.Revision)
 	}
@@ -311,7 +311,7 @@ func App(serverOptions ...grpc.ServerOption) *cli.App {
 			grpc.MaxRecvMsgSize(defaults.DefaultMaxRecvMsgSize),
 			grpc.MaxSendMsgSize(defaults.DefaultMaxSendMsgSize),
 		}
-		server := grpc.NewServer(append(opts, serverOptions...)...)
+		server := grpc.NewServer(opts...)
 
 		// relative path does not work with nightlyone/lockfile
 		root, err := filepath.Abs(cfg.Root)
